@@ -40,3 +40,5 @@ lista_citas = []
 procesar_cita(lista_citas, "Juan Perez", "Cardiologia", "S")
 procesar_cita(lista_citas, "Maria Lopez", "Pediatria", "N")
 procesar_cita(lista_citas, "Luis Gomez", "Oftalmologia", "N")  # Error
+
+# Rama pruebas
